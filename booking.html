@@ -1,0 +1,158 @@
+<!doctype html>
+<!--
+  CareHome Nursing — Website #14 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Book Home Care — CareHome Nursing | #14</title>
+<meta name="description" content="Book a nurse at home in under a minute at CareHome Nursing, Lahore — pick care type, service, caregiver and date, see the cost live, get a booking reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="emergency-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Need a nurse tonight?</b> Our helpline is open 24/7 — call now, we can start care today.</span>
+    <span>Helpline: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="CareHome Nursing home">
+      <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3Z"/></svg></span>
+      <span><b>CareHome</b><small>HOME NURSING SERVICE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a><a href="services.html" data-page="services">Services</a><a href="caregivers.html" data-page="caregivers">Caregivers</a><a href="booking.html" data-page="booking" class="active">Booking</a><a href="about.html" data-page="about">About</a><a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #14</span>
+    <a class="btn btn-primary" href="booking.html">Book Home Care</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+
+<main id="top">
+<div class="page-hero"><div class="wrap"><span class="chip">Book Home Care</span><h1>Book a nurse in under a minute</h1><p class="lead">Pick the care type, service and start date — you will see the estimated cost instantly, get a booking reference, and our coordinator calls to confirm.</p></div></div>
+<!-- BOOKING -->
+<section class="block alt" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="chip">Book Home Care</span>
+      <h2>Book a nurse in under a minute</h2>
+      <p>Pick the care type, service and start date — you'll see the estimated cost instantly. We confirm every booking with a call or SMS.</p>
+    </div>
+    <div class="steps" aria-label="How booking works">
+      <div class="step"><b>1</b><span><strong>Pick care type &amp; service</strong><small>Elderly, recovery, mother &amp; baby — with a clear price in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Choose caregiver, date &amp; duration</strong><small>See the estimated cost update live as you pick.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Confirm &amp; get your reference</strong><small>We call or SMS to confirm — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="bookForm" novalidate>
+        <h3>Care booking details</h3>
+        <p class="sub">Fields marked * are required. For urgent care tonight, please call <a href="tel:+923007654321"><b>0300 765 4321</b></a> instead of booking.</p>
+        <div class="f-grid">
+          <div class="full">
+            <label class="fl">Care needed for *</label>
+            <div class="pet-pick" id="carePick">
+              <button type="button" class="active" data-care="Elderly Care" data-service="Elderly Care at Home">👴 Elderly</button>
+              <button type="button" data-care="Post-Surgery Care" data-service="Post-Surgery &amp; Recovery Care">🏥 Post-Surgery</button>
+              <button type="button" data-care="Nursing Visit" data-service="Nursing Visit at Home">🩺 Nursing Visit</button>
+              <button type="button" data-care="Mother &amp; Baby Care" data-service="Mother &amp; Baby Care">🍼 Mother &amp; Baby</button>
+              <button type="button" data-care="Physiotherapy" data-service="Physiotherapy at Home">💪 Physiotherapy</button>
+              <button type="button" data-care="24/7 Live-in Care" data-service="24/7 Live-in Care">🌙 Live-in Care</button>
+            </div>
+          </div>
+          <div><label class="fl" for="patientName">Patient's name *</label><input id="patientName" required placeholder="e.g. Muhammad Ashraf" /></div>
+          <div><label class="fl" for="yourName">Your name *</label><input id="yourName" required placeholder="e.g. Ali Hassan" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="service">Service *</label>
+            <select id="service">
+              <option value="4500" data-unit="day" data-label="Elderly Care at Home">Elderly Care at Home — Rs. 4,500 / day</option>
+              <option value="5000" data-unit="day" data-label="Post-Surgery &amp; Recovery Care">Post-Surgery &amp; Recovery Care — Rs. 5,000 / day</option>
+              <option value="2500" data-unit="visit" data-label="Nursing Visit at Home">Nursing Visit at Home — Rs. 2,500 / visit</option>
+              <option value="3500" data-unit="day" data-label="Mother &amp; Baby Care">Mother &amp; Baby Care — Rs. 3,500 / day</option>
+              <option value="3000" data-unit="session" data-label="Physiotherapy at Home">Physiotherapy at Home — Rs. 3,000 / session</option>
+              <option value="90000" data-unit="month" data-label="24/7 Live-in Care">24/7 Live-in Care — Rs. 90,000 / month</option>
+            </select>
+          </div>
+          <div><label class="fl" for="caregiver">Preferred caregiver</label>
+            <select id="caregiver">
+              <option>First available</option><option>Nurse Ayesha Siddiqui</option><option>Nurse Muhammad Bilal</option><option>Caregiver Fatima Noor</option>
+            </select>
+          </div>
+          <div><label class="fl" for="duration">Care duration *</label>
+            <select id="duration">
+              <option value="1">1 day / visit</option><option value="3">3 days</option><option value="7" selected>7 days (1 week)</option><option value="14">14 days</option><option value="30">30 days (1 month)</option>
+            </select>
+          </div>
+          <div><label class="fl" for="date">Start date *</label><input type="date" id="date" required /></div>
+          <div><label class="fl" for="time">Preferred time *</label>
+            <select id="time">
+              <option>8:00 AM</option><option>9:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+              <option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option>
+              <option>6:00 PM</option><option selected>7:00 PM</option><option>8:00 PM</option>
+            </select>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything we should know? (condition, age, medicines)</label><textarea id="notes" rows="3" placeholder="e.g. My father is 72, diabetic, recovering from hip surgery last week…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Care Booking →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send booking on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Booking summary">
+        <h3>Your care summary</h3>
+        <div class="sum-row"><span>Care for</span><b id="sumCare">Elderly Care</b></div>
+        <div class="sum-row"><span>Service</span><b id="sumService">Elderly Care at Home</b></div>
+        <div class="sum-row"><span>Caregiver</span><b id="sumCaregiver">First available</b></div>
+        <div class="sum-row"><span>Duration</span><b id="sumDuration">7 days (1 week)</b></div>
+        <div class="sum-row"><span>Start date</span><b id="sumDate">Select a date</b></div>
+        <div class="sum-row"><span>Time</span><b id="sumTime">7:00 PM</b></div>
+        <div class="sum-total"><span>Estimated cost</span><span id="sumTotal">Rs. 31,500</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Estimate only — the final price is confirmed after a free home assessment, always before care begins. The first assessment visit is <b>free</b>.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help booking?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp us and our coordinator will book it for you.</p>
+        <a class="btn btn-ghost" href="tel:+923007654321" style="width:100%;justify-content:center">☎ 0300 765 4321 (Helpline)</a>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>CareHome Nursing</h4>
+        <p>Trained nurses and caregivers at your doorstep in Lahore — elderly care, post-surgery care, mother &amp; baby care and 24/7 live-in care.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Helpline 24/7:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Services</h4>
+        <a href="services.html">Elderly Care at Home</a><a href="services.html">Post-Surgery Care</a><a href="services.html">Nursing Visits</a><a href="services.html">Mother &amp; Baby Care</a><a href="services.html">Physiotherapy at Home</a>
+      </div>
+      <div><h4>CareHome</h4>
+        <a href="caregivers.html">Meet Our Caregivers</a><a href="about.html">Home-Care Packages</a><a href="booking.html">Book Home Care</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321 (Helpline)</a><a href="mailto:care@carehomenursing.pk">care@carehomenursing.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 CareHome Nursing. All rights reserved.</span>
+      <span>Website #14 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
